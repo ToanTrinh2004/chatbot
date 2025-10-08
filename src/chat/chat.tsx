@@ -18,7 +18,7 @@ const Chat: React.FC = () => {
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
-  const [sessionId, setSessionId] = useState<string>(() => {
+  const [sessionId] = useState<string>(() => {
     // Try to get sessionId from localStorage
     const stored = localStorage.getItem("sessionId");
     if (stored) return stored;
